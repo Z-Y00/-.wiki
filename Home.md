@@ -31,10 +31,10 @@ https://github.com/HulkSun/C-course/blob/master/23.c
 
 ## c语言实验报告
  第二次实验：流程控制实验
-https://github.com/Y00-rgy/-/blob/master/ctest-2-report.txt
+https://github.com/Z-Y00/-/blob/master/ctest-2-report.txt
 
 ## 使用其他语言完成作业
 usecpy.c由某位jj编写，因为学校只让用c
-https://github.com/Y00-rgy/-/blob/master/usecpy.c
+https://github.com/Z-Y00/-/blob/master/usecpy.c
 
 2017-华科-计算机
