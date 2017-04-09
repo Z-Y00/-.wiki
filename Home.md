@@ -37,4 +37,4 @@ https://github.com/Z-Y00/-/blob/master/ctest-2-report.txt
 usecpy.c由某位jj编写，因为学校只让用c
 https://github.com/Z-Y00/-/blob/master/usecpy.c
 
-2017-华科-计算机
+2017-华科-计算机-C语言作业
